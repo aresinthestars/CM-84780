@@ -1,0 +1,52 @@
+*{
+margin: 0;
+padding: 0;
+}
+
+
+
+
+.cuadradito{
+    background-color: red;
+    height: 200px;
+    width: 200px;
+    margin-top: 200px;
+    border: 10px solid blue;
+    align-items: center;
+
+}
+
+.parrafo{
+    color: aliceblue;
+    text-align: center;
+    padding: 5px;
+    font-size: 30px;
+
+}
+
+.titulo{
+    color: blue;
+}
+
+
+
+p{background-color: red;}
+
+.segundoParrafo{
+background-color: black;
+color: aliceblue;
+border-radius: 50px;}
+
+
+
+#parrafo{ 
+
+    background-color: blueviolet;
+}
+
+
+
+
+
+
+

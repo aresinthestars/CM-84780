@@ -1,0 +1,27 @@
+.link{
+color: aqua;
+}
+
+
+.link:hover {color: brown;
+background-color: aquamarine;
+font-size: 150px;
+border-color: 5px solid black;
+transition: 3s;
+}
+
+
+.boton{color: chocolate;
+ background-color: aqua;
+ transition: 3s;
+}
+
+.boton:active{
+    background-color:  green;
+    transition: 2s;
+}
+
+input:required {
+    border: 5px solid red;
+}
+
